@@ -73,8 +73,17 @@ const Footer = () => (
         ))}
       </div>
 
-      <div className="mt-10 border-t border-gray-200 dark:border-white/10 pt-6 text-center text-sm text-gray-600 dark:text-slate-400 sm:mt-12">
+      <div className="mt-10 border-t border-gray-200 dark:border-white/10 pt-6 text-center text-sm text-gray-600 dark:text-slate-400 sm:mt-12 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4">
         <p>© 2026 Airbnb Capstone.</p>
+        <span className="hidden sm:inline" aria-hidden="true">•</span>
+        <a
+          href="https://hukiebook.duckdns.org/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-medium text-rose-600 dark:text-rose-400 hover:underline"
+        >
+          HUKI EBOOK — Sàn Sách &amp; Ebook Bản Quyền
+        </a>
       </div>
     </div>
   </footer>
